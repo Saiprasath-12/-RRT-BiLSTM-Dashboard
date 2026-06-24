@@ -1,0 +1,21 @@
+patient_id,name,age,ward,block,diagnosis,respiratory_rate,spo2,heart_rate,systolic_bp,temperature,avpu,avpu_encoded,current_rrt_score,rrt_category,predicted_rrt_4hr,predicted_rrt_8hr,last_recorded_at,sequence
+P1001,Siva,50,General,A,Fever,15,100,84,120,37.2,Alert,2,0,Stable,0,0,2026-06-24T09:23:32+00:00,278
+P1002,Ravi,65,ICU,B,Pneumonia,30,94,116,84,38.7,Alert,2,8,Warning,4,4,2026-06-24T09:23:32+00:00,279
+P1003,Kumar,72,ICU,A,Sepsis,33,82,136,75,40.3,Pain,1,16,Critical,4,4,2026-06-24T09:23:32+00:00,280
+P1004,Arun,45,General,C,Diabetes,18,99,73,114,37.0,Alert,2,0,Stable,0,1,2026-06-24T09:23:32+00:00,281
+P1005,Mani,59,Cardiac,A,Heart Failure,22,87,120,100,38.1,Alert,2,6,Warning,4,4,2026-06-24T09:23:32+00:00,282
+P1006,Senthil,38,General,B,Typhoid,16,99,111,111,38.8,Unresponsive,2,7,Warning,1,1,2026-06-24T09:23:32+00:00,283
+P1007,Gokul,61,ICU,C,COPD,25,91,121,93,38.1,Alert,2,6,Warning,4,4,2026-06-24T09:23:32+00:00,284
+P1008,Prakash,70,ICU,A,Stroke,28,83,135,81,37.2,Voice,1,10,Warning,3,3,2026-06-24T09:23:32+00:00,285
+P1009,Vijay,48,General,A,Fever,17,99,66,119,36.9,Alert,2,0,Stable,0,0,2026-06-24T09:23:32+00:00,286
+P1010,Ajith,54,Cardiac,B,Hypertension,26,96,105,102,37.8,Alert,2,4,Stable,2,3,2026-06-24T09:23:32+00:00,287
+P1011,Bala,67,ICU,A,Sepsis,38,82,146,72,40.2,Pain,0,16,Critical,4,4,2026-06-24T09:23:32+00:00,288
+P1012,Dinesh,43,General,C,Viral Fever,22,99,91,121,37.0,Alert,2,1,Stable,1,1,2026-06-24T09:23:32+00:00,289
+P1013,Karthik,58,Cardiac,A,Heart Failure,30,86,113,95,38.1,Alert,2,8,Warning,3,4,2026-06-24T09:23:32+00:00,290
+P1014,Saravanan,63,ICU,B,Pneumonia,34,90,114,99,38.0,Voice,1,8,Warning,4,4,2026-06-24T09:23:32+00:00,291
+P1015,Ramesh,35,General,B,Gastritis,24,99,90,120,37.1,Alert,2,1,Stable,0,0,2026-06-24T09:23:32+00:00,292
+P1016,Harish,76,ICU,C,Sepsis,34,79,145,88,40.2,Pain,0,15,Critical,4,5,2026-06-24T09:23:32+00:00,293
+P1017,Naveen,51,General,A,Fever,18,97,91,111,37.2,Alert,2,0,Stable,0,0,2026-06-24T09:23:32+00:00,294
+P1018,Surya,64,Cardiac,C,MI,31,87,111,87,37.7,Voice,1,10,Warning,3,3,2026-06-24T09:23:32+00:00,295
+P1019,Yogesh,47,General,A,Dengue,22,97,73,100,37.6,Alert,2,2,Stable,2,2,2026-06-24T09:23:32+00:00,296
+P1020,Akash,69,ICU,B,COPD,36,84,123,84,38.9,Alert,1,11,Warning,4,4,2026-06-24T09:23:32+00:00,297
